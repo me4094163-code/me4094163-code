@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 400" width="1000" height="400">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070a1c"/><stop offset=".55" stop-color="#1a1446"/><stop offset="1" stop-color="#083a4c"/></linearGradient>
+<linearGradient id="ttl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#9fe9f5"/><stop offset="1" stop-color="#24c6dc"/></linearGradient>
+<linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24c6dc" stop-opacity=".35"/><stop offset="1" stop-color="#24c6dc" stop-opacity="0"/></linearGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24c6dc" stop-opacity=".9"/><stop offset="1" stop-color="#8b7cff" stop-opacity=".15"/></linearGradient>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#fff" fill-opacity=".07"/></pattern>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1000" height="400" fill="url(#bg)"/><rect width="1000" height="400" fill="url(#grid)"/>
+<text x="35" y="330" font-family="'Fira Code', 'Courier New', monospace" font-size="13" fill="#24c6dc" fill-opacity="0">01<animate attributeName="y" values="340;60" dur="14.7s" begin="-5.8s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0;.35;.35;0" keyTimes="0;.2;.7;1" dur="14.7s" begin="-5.8s" repeatCount="indefinite"/></text>
+<text x="107" y="330" font-family="'Fira Code', 'Courier New', monospace" font-size="13" fill="#24c6dc" fill-opacity="0">{ }<animate attributeName="y" values="340;60" dur="13.9s" begin="-1.3s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0;.35;.35;0" keyTimes="0;.2;.7;1" dur="13.9s" begin="-1.3s" repeatCount="indefinite"/></text>
+<text x="214" y="330" font-family="'Fira Code', 'Courier New', monospace" font-size="19" fill="#24c6dc" fill-opacity="0">∑<animate attributeName="y" values="340;60" dur="12.0s" begin="-0.5s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0;.35;.35;0" keyTimes="0;.2;.7;1" dur="12.0s" begin="-0.5s" repeatCount="indefinite"/></text>
+<text x="278" y="330" font-family="'Fira Code', 'Courier New', monospace" font-size="19" fill="#24c6dc" fill-opacity="0">σ<animate attributeName="y" values="340;60" dur="9.4s" begin="-0.9s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0;.35;.35;0" keyTimes="0;.2;.7;1" dur="9.4s" begin="-0.9s" repeatCount="indefinite"/></text>
+<text x="346" y="330" font-family="'Fira Code', 'Courier New', monospace" font-size="16" fill="#24c6dc" fill-opacity="0">∂<animate attributeName="y" values="340;60" dur="14.0s" begin="-1.7s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0;.35;.35;0" keyTimes="0;.2;.7;1" dur="14.0s" begin="-1.7s" repeatCount="indefinite"/></text>
+<text x="445" y="330" font-family="'Fira Code', 'Courier New', monospace" font-size="19" fill="#24c6dc" fill-opacity="0">λ<animate attributeName="y" values="340;60" dur="12.8s" begin="-12.1s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0;.35;.35;0" keyTimes="0;.2;.7;1" dur="12.8s" begin="-12.1s" repeatCount="indefinite"/></text>
+<text x="506" y="330" font-family="'Fira Code', 'Courier New', monospace" font-size="15" fill="#24c6dc" fill-opacity="0">10<animate attributeName="y" values="340;60" dur="14.9s" begin="-0.7s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0;.35;.35;0" keyTimes="0;.2;.7;1" dur="14.9s" begin="-0.7s" repeatCount="indefinite"/></text>
+<text x="594" y="330" font-family="'Fira Code', 'Courier New', monospace" font-size="17" fill="#24c6dc" fill-opacity="0">π<animate attributeName="y" values="340;60" dur="11.5s" begin="-6.2s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0;.35;.35;0" keyTimes="0;.2;.7;1" dur="11.5s" begin="-6.2s" repeatCount="indefinite"/></text>
+<text x="682" y="330" font-family="'Fira Code', 'Courier New', monospace" font-size="16" fill="#24c6dc" fill-opacity="0">x²<animate attributeName="y" values="340;60" dur="13.9s" begin="-2.5s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0;.35;.35;0" keyTimes="0;.2;.7;1" dur="13.9s" begin="-2.5s" repeatCount="indefinite"/></text>
+<text x="756" y="330" font-family="'Fira Code', 'Courier New', monospace" font-size="13" fill="#24c6dc" fill-opacity="0">μ<animate attributeName="y" values="340;60" dur="9.6s" begin="-6.8s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0;.35;.35;0" keyTimes="0;.2;.7;1" dur="9.6s" begin="-6.8s" repeatCount="indefinite"/></text>
+<text x="844" y="330" font-family="'Fira Code', 'Courier New', monospace" font-size="19" fill="#24c6dc" fill-opacity="0">[ ]<animate attributeName="y" values="340;60" dur="10.2s" begin="-7.0s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0;.35;.35;0" keyTimes="0;.2;.7;1" dur="10.2s" begin="-7.0s" repeatCount="indefinite"/></text>
+<text x="929" y="330" font-family="'Fira Code', 'Courier New', monospace" font-size="20" fill="#24c6dc" fill-opacity="0">∫<animate attributeName="y" values="340;60" dur="10.9s" begin="-6.4s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0;.35;.35;0" keyTimes="0;.2;.7;1" dur="10.9s" begin="-6.4s" repeatCount="indefinite"/></text>
+<g stroke="#24c6dc" stroke-opacity=".16" stroke-width="1">
+<line x1="640" y1="96" x2="730" y2="60"/>
+<line x1="640" y1="96" x2="730" y2="96"/>
+<line x1="640" y1="96" x2="730" y2="132"/>
+<line x1="640" y1="96" x2="730" y2="168"/>
+<line x1="640" y1="96" x2="730" y2="204"/>
+<line x1="640" y1="96" x2="730" y2="240"/>
+<line x1="640" y1="132" x2="730" y2="60"/>
+<line x1="640" y1="132" x2="730" y2="96"/>
+<line x1="640" y1="132" x2="730" y2="132"/>
+<line x1="640" y1="132" x2="730" y2="168"/>
+<line x1="640" y1="132" x2="730" y2="204"/>
+<line x1="640" y1="132" x2="730" y2="240"/>
+<line x1="640" y1="168" x2="730" y2="60"/>
+<line x1="640" y1="168" x2="730" y2="96"/>
+<line x1="640" y1="168" x2="730" y2="132"/>
+<line x1="640" y1="168" x2="730" y2="168"/>
+<line x1="640" y1="168" x2="730" y2="204"/>
+<line x1="640" y1="168" x2="730" y2="240"/>
+<line x1="640" y1="204" x2="730" y2="60"/>
+<line x1="640" y1="204" x2="730" y2="96"/>
+<line x1="640" y1="204" x2="730" y2="132"/>
+<line x1="640" y1="204" x2="730" y2="168"/>
+<line x1="640" y1="204" x2="730" y2="204"/>
+<line x1="640" y1="204" x2="730" y2="240"/>
+<line x1="730" y1="60" x2="820" y2="60"/>
+<line x1="730" y1="60" x2="820" y2="96"/>
+<line x1="730" y1="60" x2="820" y2="132"/>
+<line x1="730" y1="60" x2="820" y2="168"/>
+<line x1="730" y1="60" x2="820" y2="204"/>
+<line x1="730" y1="60" x2="820" y2="240"/>
+<line x1="730" y1="96" x2="820" y2="60"/>
+<line x1="730" y1="96" x2="820" y2="96"/>
+<line x1="730" y1="96" x2="820" y2="132"/>
+<line x1="730" y1="96" x2="820" y2="168"/>
+<line x1="730" y1="96" x2="820" y2="204"/>
+<line x1="730" y1="96" x2="820" y2="240"/>
+<line x1="730" y1="132" x2="820" y2="60"/>
+<line x1="730" y1="132" x2="820" y2="96"/>
+<line x1="730" y1="132" x2="820" y2="132"/>
+<line x1="730" y1="132" x2="820" y2="168"/>
+<line x1="730" y1="132" x2="820" y2="204"/>
+<line x1="730" y1="132" x2="820" y2="240"/>
+<line x1="730" y1="168" x2="820" y2="60"/>
+<line x1="730" y1="168" x2="820" y2="96"/>
+<line x1="730" y1="168" x2="820" y2="132"/>
+<line x1="730" y1="168" x2="820" y2="168"/>
+<line x1="730" y1="168" x2="820" y2="204"/>
+<line x1="730" y1="168" x2="820" y2="240"/>
+<line x1="730" y1="204" x2="820" y2="60"/>
+<line x1="730" y1="204" x2="820" y2="96"/>
+<line x1="730" y1="204" x2="820" y2="132"/>
+<line x1="730" y1="204" x2="820" y2="168"/>
+<line x1="730" y1="204" x2="820" y2="204"/>
+<line x1="730" y1="204" x2="820" y2="240"/>
+<line x1="730" y1="240" x2="820" y2="60"/>
+<line x1="730" y1="240" x2="820" y2="96"/>
+<line x1="730" y1="240" x2="820" y2="132"/>
+<line x1="730" y1="240" x2="820" y2="168"/>
+<line x1="730" y1="240" x2="820" y2="204"/>
+<line x1="730" y1="240" x2="820" y2="240"/>
+<line x1="820" y1="60" x2="910" y2="114"/>
+<line x1="820" y1="60" x2="910" y2="150"/>
+<line x1="820" y1="60" x2="910" y2="186"/>
+<line x1="820" y1="96" x2="910" y2="114"/>
+<line x1="820" y1="96" x2="910" y2="150"/>
+<line x1="820" y1="96" x2="910" y2="186"/>
+<line x1="820" y1="132" x2="910" y2="114"/>
+<line x1="820" y1="132" x2="910" y2="150"/>
+<line x1="820" y1="132" x2="910" y2="186"/>
+<line x1="820" y1="168" x2="910" y2="114"/>
+<line x1="820" y1="168" x2="910" y2="150"/>
+<line x1="820" y1="168" x2="910" y2="186"/>
+<line x1="820" y1="204" x2="910" y2="114"/>
+<line x1="820" y1="204" x2="910" y2="150"/>
+<line x1="820" y1="204" x2="910" y2="186"/>
+<line x1="820" y1="240" x2="910" y2="114"/>
+<line x1="820" y1="240" x2="910" y2="150"/>
+<line x1="820" y1="240" x2="910" y2="186"/>
+</g>
+<circle r="2.6" fill="#ffd166" filter="url(#glow)"><animateMotion dur="1.8s" begin="-1.5s" repeatCount="indefinite" path="M730 168 L820 204"/></circle>
+<circle r="2.6" fill="#24c6dc" filter="url(#glow)"><animateMotion dur="2.8s" begin="-0.2s" repeatCount="indefinite" path="M730 132 L820 132"/></circle>
+<circle r="2.6" fill="#ffd166" filter="url(#glow)"><animateMotion dur="2.0s" begin="-1.1s" repeatCount="indefinite" path="M730 96 L820 96"/></circle>
+<circle r="2.6" fill="#ff6b9d" filter="url(#glow)"><animateMotion dur="2.3s" begin="-1.4s" repeatCount="indefinite" path="M640 204 L730 240"/></circle>
+<circle r="2.6" fill="#24c6dc" filter="url(#glow)"><animateMotion dur="2.7s" begin="-1.4s" repeatCount="indefinite" path="M820 240 L910 114"/></circle>
+<circle r="2.6" fill="#24c6dc" filter="url(#glow)"><animateMotion dur="1.7s" begin="-2.1s" repeatCount="indefinite" path="M640 132 L730 204"/></circle>
+<circle r="2.6" fill="#ff6b9d" filter="url(#glow)"><animateMotion dur="1.9s" begin="-1.2s" repeatCount="indefinite" path="M820 240 L910 150"/></circle>
+<circle r="2.6" fill="#ffd166" filter="url(#glow)"><animateMotion dur="1.6s" begin="-1.4s" repeatCount="indefinite" path="M820 132 L910 150"/></circle>
+<circle r="2.6" fill="#fff" filter="url(#glow)"><animateMotion dur="2.3s" begin="-1.5s" repeatCount="indefinite" path="M820 96 L910 114"/></circle>
+<circle r="2.6" fill="#fff" filter="url(#glow)"><animateMotion dur="2.5s" begin="-0.4s" repeatCount="indefinite" path="M730 168 L820 96"/></circle>
+<circle r="2.6" fill="#fff" filter="url(#glow)"><animateMotion dur="2.1s" begin="-2.8s" repeatCount="indefinite" path="M730 240 L820 168"/></circle>
+<circle r="2.6" fill="#ff6b9d" filter="url(#glow)"><animateMotion dur="1.7s" begin="-1.3s" repeatCount="indefinite" path="M730 132 L820 60"/></circle>
+<circle r="2.6" fill="#ffd166" filter="url(#glow)"><animateMotion dur="2.7s" begin="-2.5s" repeatCount="indefinite" path="M640 132 L730 168"/></circle>
+<circle r="2.6" fill="#ffd166" filter="url(#glow)"><animateMotion dur="2.4s" begin="-3.0s" repeatCount="indefinite" path="M640 168 L730 168"/></circle>
+<circle r="2.6" fill="#ff6b9d" filter="url(#glow)"><animateMotion dur="2.7s" begin="-0.5s" repeatCount="indefinite" path="M730 204 L820 240"/></circle>
+<circle r="2.6" fill="#fff" filter="url(#glow)"><animateMotion dur="1.8s" begin="-2.0s" repeatCount="indefinite" path="M820 204 L910 114"/></circle>
+<circle cx="640" cy="96" r="8" fill="#0f0c29" stroke="#ffd166" stroke-width="2"/><circle cx="640" cy="96" r="4" fill="#ffd166"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-0.0s" repeatCount="indefinite"/></circle>
+<circle cx="640" cy="132" r="8" fill="#0f0c29" stroke="#ffd166" stroke-width="2"/><circle cx="640" cy="132" r="4" fill="#ffd166"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-2.0s" repeatCount="indefinite"/></circle>
+<circle cx="640" cy="168" r="8" fill="#0f0c29" stroke="#ffd166" stroke-width="2"/><circle cx="640" cy="168" r="4" fill="#ffd166"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-0.4s" repeatCount="indefinite"/></circle>
+<circle cx="640" cy="204" r="8" fill="#0f0c29" stroke="#ffd166" stroke-width="2"/><circle cx="640" cy="204" r="4" fill="#ffd166"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-0.7s" repeatCount="indefinite"/></circle>
+<circle cx="730" cy="60" r="8" fill="#0f0c29" stroke="#24c6dc" stroke-width="2"/><circle cx="730" cy="60" r="4" fill="#24c6dc"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-0.3s" repeatCount="indefinite"/></circle>
+<circle cx="730" cy="96" r="8" fill="#0f0c29" stroke="#24c6dc" stroke-width="2"/><circle cx="730" cy="96" r="4" fill="#24c6dc"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-1.3s" repeatCount="indefinite"/></circle>
+<circle cx="730" cy="132" r="8" fill="#0f0c29" stroke="#24c6dc" stroke-width="2"/><circle cx="730" cy="132" r="4" fill="#24c6dc"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-1.5s" repeatCount="indefinite"/></circle>
+<circle cx="730" cy="168" r="8" fill="#0f0c29" stroke="#24c6dc" stroke-width="2"/><circle cx="730" cy="168" r="4" fill="#24c6dc"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-0.8s" repeatCount="indefinite"/></circle>
+<circle cx="730" cy="204" r="8" fill="#0f0c29" stroke="#24c6dc" stroke-width="2"/><circle cx="730" cy="204" r="4" fill="#24c6dc"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-0.3s" repeatCount="indefinite"/></circle>
+<circle cx="730" cy="240" r="8" fill="#0f0c29" stroke="#24c6dc" stroke-width="2"/><circle cx="730" cy="240" r="4" fill="#24c6dc"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-2.1s" repeatCount="indefinite"/></circle>
+<circle cx="820" cy="60" r="8" fill="#0f0c29" stroke="#24c6dc" stroke-width="2"/><circle cx="820" cy="60" r="4" fill="#24c6dc"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-2.3s" repeatCount="indefinite"/></circle>
+<circle cx="820" cy="96" r="8" fill="#0f0c29" stroke="#24c6dc" stroke-width="2"/><circle cx="820" cy="96" r="4" fill="#24c6dc"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-1.6s" repeatCount="indefinite"/></circle>
+<circle cx="820" cy="132" r="8" fill="#0f0c29" stroke="#24c6dc" stroke-width="2"/><circle cx="820" cy="132" r="4" fill="#24c6dc"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-1.8s" repeatCount="indefinite"/></circle>
+<circle cx="820" cy="168" r="8" fill="#0f0c29" stroke="#24c6dc" stroke-width="2"/><circle cx="820" cy="168" r="4" fill="#24c6dc"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-1.1s" repeatCount="indefinite"/></circle>
+<circle cx="820" cy="204" r="8" fill="#0f0c29" stroke="#24c6dc" stroke-width="2"/><circle cx="820" cy="204" r="4" fill="#24c6dc"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-2.1s" repeatCount="indefinite"/></circle>
+<circle cx="820" cy="240" r="8" fill="#0f0c29" stroke="#24c6dc" stroke-width="2"/><circle cx="820" cy="240" r="4" fill="#24c6dc"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-2.3s" repeatCount="indefinite"/></circle>
+<circle cx="910" cy="114" r="8" fill="#0f0c29" stroke="#ff6b9d" stroke-width="2"/><circle cx="910" cy="114" r="4" fill="#ff6b9d"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-1.6s" repeatCount="indefinite"/></circle>
+<circle cx="910" cy="150" r="8" fill="#0f0c29" stroke="#ff6b9d" stroke-width="2"/><circle cx="910" cy="150" r="4" fill="#ff6b9d"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-1.3s" repeatCount="indefinite"/></circle>
+<circle cx="910" cy="186" r="8" fill="#0f0c29" stroke="#ff6b9d" stroke-width="2"/><circle cx="910" cy="186" r="4" fill="#ff6b9d"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-1.0s" repeatCount="indefinite"/></circle>
+<g font-family="'Fira Code', 'Courier New', monospace" font-size="10" fill="#9fe9f5" fill-opacity=".6" text-anchor="middle"><text x="640" y="214">input</text><text x="775" y="228">hidden</text><text x="910" y="214">output</text></g>
+<text x="60" y="92" font-family="'Fira Code', 'Courier New', monospace" font-size="13" letter-spacing="3" fill="#24c6dc">// DATA SCIENTIST · AI ENGINEER · BI ANALYST</text>
+<text x="60" y="165" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="64" font-weight="800" fill="url(#ttl)" filter="url(#glow)">Mohamed Essam</text>
+<text x="62" y="205" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="20" fill="#cfeff6">I turn raw data into models, dashboards &amp; decisions.</text>
+<rect x="62" y="225" width="11" height="22" fill="#24c6dc"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1s" repeatCount="indefinite"/></rect>
+<text x="82" y="243" font-family="'Fira Code', 'Courier New', monospace" font-size="15" fill="#ffd166">model.fit(data).deploy()</text>
+<rect x="62" y="262" width="201" height="26" rx="13" fill="#ffd166" fill-opacity=".12" stroke="#ffd166" stroke-opacity=".7"/><text x="162" y="279" text-anchor="middle" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#ffd166">NTI / Huawei AI · 96.5%</text>
+<rect x="272.79999999999995" y="262" width="79" height="26" rx="13" fill="#5ef2b0" fill-opacity=".12" stroke="#5ef2b0" stroke-opacity=".7"/><text x="312" y="279" text-anchor="middle" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#5ef2b0">FastAPI</text>
+<rect x="361.99999999999994" y="262" width="87" height="26" rx="13" fill="#8b7cff" fill-opacity=".12" stroke="#8b7cff" stroke-opacity=".7"/><text x="405" y="279" text-anchor="middle" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#8b7cff">Power BI</text>
+<line x1="0" y1="392" x2="1000" y2="392" stroke="#24c6dc" stroke-opacity=".5"/>
+<rect x="40.0" width="14" rx="2" fill="url(#bar)" y="365" height="27"><animate attributeName="height" values="12;27;12" dur="2.4s" begin="-1.2s" repeatCount="indefinite"/><animate attributeName="y" values="380;365;380" dur="2.4s" begin="-1.2s" repeatCount="indefinite"/></rect>
+<rect x="58.4" width="14" rx="2" fill="url(#bar)" y="364" height="28"><animate attributeName="height" values="12;28;12" dur="2.4s" begin="-0.5s" repeatCount="indefinite"/><animate attributeName="y" values="380;364;380" dur="2.4s" begin="-0.5s" repeatCount="indefinite"/></rect>
+<rect x="76.8" width="14" rx="2" fill="url(#bar)" y="363" height="29"><animate attributeName="height" values="13;29;13" dur="3.4s" begin="-1.5s" repeatCount="indefinite"/><animate attributeName="y" values="379;363;379" dur="3.4s" begin="-1.5s" repeatCount="indefinite"/></rect>
+<rect x="95.2" width="14" rx="2" fill="url(#bar)" y="362" height="30"><animate attributeName="height" values="14;30;14" dur="2.0s" begin="-1.2s" repeatCount="indefinite"/><animate attributeName="y" values="378;362;378" dur="2.0s" begin="-1.2s" repeatCount="indefinite"/></rect>
+<rect x="113.6" width="14" rx="2" fill="url(#bar)" y="360" height="32"><animate attributeName="height" values="14;32;14" dur="2.0s" begin="-1.1s" repeatCount="indefinite"/><animate attributeName="y" values="378;360;378" dur="2.0s" begin="-1.1s" repeatCount="indefinite"/></rect>
+<rect x="132.0" width="14" rx="2" fill="url(#bar)" y="358" height="34"><animate attributeName="height" values="15;34;15" dur="2.7s" begin="-2.5s" repeatCount="indefinite"/><animate attributeName="y" values="377;358;377" dur="2.7s" begin="-2.5s" repeatCount="indefinite"/></rect>
+<rect x="150.4" width="14" rx="2" fill="url(#bar)" y="356" height="36"><animate attributeName="height" values="16;36;16" dur="2.8s" begin="-0.2s" repeatCount="indefinite"/><animate attributeName="y" values="376;356;376" dur="2.8s" begin="-0.2s" repeatCount="indefinite"/></rect>
+<rect x="168.8" width="14" rx="2" fill="url(#bar)" y="354" height="38"><animate attributeName="height" values="17;38;17" dur="2.1s" begin="-0.8s" repeatCount="indefinite"/><animate attributeName="y" values="375;354;375" dur="2.1s" begin="-0.8s" repeatCount="indefinite"/></rect>
+<rect x="187.2" width="14" rx="2" fill="url(#bar)" y="351" height="41"><animate attributeName="height" values="18;41;18" dur="2.8s" begin="-2.7s" repeatCount="indefinite"/><animate attributeName="y" values="374;351;374" dur="2.8s" begin="-2.7s" repeatCount="indefinite"/></rect>
+<rect x="205.6" width="14" rx="2" fill="url(#bar)" y="348" height="44"><animate attributeName="height" values="20;44;20" dur="2.8s" begin="-1.3s" repeatCount="indefinite"/><animate attributeName="y" values="372;348;372" dur="2.8s" begin="-1.3s" repeatCount="indefinite"/></rect>
+<rect x="224.0" width="14" rx="2" fill="url(#bar)" y="346" height="46"><animate attributeName="height" values="21;46;21" dur="2.0s" begin="-1.0s" repeatCount="indefinite"/><animate attributeName="y" values="371;346;371" dur="2.0s" begin="-1.0s" repeatCount="indefinite"/></rect>
+<rect x="242.4" width="14" rx="2" fill="url(#bar)" y="342" height="50"><animate attributeName="height" values="22;50;22" dur="3.4s" begin="-1.6s" repeatCount="indefinite"/><animate attributeName="y" values="370;342;370" dur="3.4s" begin="-1.6s" repeatCount="indefinite"/></rect>
+<rect x="260.8" width="14" rx="2" fill="url(#bar)" y="339" height="53"><animate attributeName="height" values="24;53;24" dur="2.3s" begin="-0.3s" repeatCount="indefinite"/><animate attributeName="y" values="368;339;368" dur="2.3s" begin="-0.3s" repeatCount="indefinite"/></rect>
+<rect x="279.2" width="14" rx="2" fill="url(#bar)" y="336" height="56"><animate attributeName="height" values="25;56;25" dur="3.0s" begin="-2.2s" repeatCount="indefinite"/><animate attributeName="y" values="367;336;367" dur="3.0s" begin="-2.2s" repeatCount="indefinite"/></rect>
+<rect x="297.6" width="14" rx="2" fill="url(#bar)" y="332" height="60"><animate attributeName="height" values="27;60;27" dur="2.6s" begin="-1.8s" repeatCount="indefinite"/><animate attributeName="y" values="365;332;365" dur="2.6s" begin="-1.8s" repeatCount="indefinite"/></rect>
+<rect x="316.0" width="14" rx="2" fill="url(#bar)" y="329" height="63"><animate attributeName="height" values="28;63;28" dur="2.6s" begin="-0.5s" repeatCount="indefinite"/><animate attributeName="y" values="364;329;364" dur="2.6s" begin="-0.5s" repeatCount="indefinite"/></rect>
+<rect x="334.4" width="14" rx="2" fill="url(#bar)" y="326" height="66"><animate attributeName="height" values="30;66;30" dur="3.3s" begin="-1.2s" repeatCount="indefinite"/><animate attributeName="y" values="362;326;362" dur="3.3s" begin="-1.2s" repeatCount="indefinite"/></rect>
+<rect x="352.8" width="14" rx="2" fill="url(#bar)" y="322" height="70"><animate attributeName="height" values="31;70;31" dur="2.9s" begin="-2.7s" repeatCount="indefinite"/><animate attributeName="y" values="361;322;361" dur="2.9s" begin="-2.7s" repeatCount="indefinite"/></rect>
+<rect x="371.2" width="14" rx="2" fill="url(#bar)" y="319" height="73"><animate attributeName="height" values="33;73;33" dur="3.0s" begin="-0.9s" repeatCount="indefinite"/><animate attributeName="y" values="359;319;359" dur="3.0s" begin="-0.9s" repeatCount="indefinite"/></rect>
+<rect x="389.6" width="14" rx="2" fill="url(#bar)" y="317" height="75"><animate attributeName="height" values="34;75;34" dur="2.8s" begin="-0.3s" repeatCount="indefinite"/><animate attributeName="y" values="358;317;358" dur="2.8s" begin="-0.3s" repeatCount="indefinite"/></rect>
+<rect x="408.0" width="14" rx="2" fill="url(#bar)" y="314" height="78"><animate attributeName="height" values="35;78;35" dur="3.2s" begin="-1.6s" repeatCount="indefinite"/><animate attributeName="y" values="357;314;357" dur="3.2s" begin="-1.6s" repeatCount="indefinite"/></rect>
+<rect x="426.4" width="14" rx="2" fill="url(#bar)" y="312" height="80"><animate attributeName="height" values="36;80;36" dur="3.3s" begin="-1.2s" repeatCount="indefinite"/><animate attributeName="y" values="356;312;356" dur="3.3s" begin="-1.2s" repeatCount="indefinite"/></rect>
+<rect x="444.8" width="14" rx="2" fill="url(#bar)" y="310" height="82"><animate attributeName="height" values="37;82;37" dur="2.2s" begin="-1.2s" repeatCount="indefinite"/><animate attributeName="y" values="355;310;355" dur="2.2s" begin="-1.2s" repeatCount="indefinite"/></rect>
+<rect x="463.2" width="14" rx="2" fill="url(#bar)" y="309" height="83"><animate attributeName="height" values="37;83;37" dur="2.6s" begin="-1.7s" repeatCount="indefinite"/><animate attributeName="y" values="355;309;355" dur="2.6s" begin="-1.7s" repeatCount="indefinite"/></rect>
+<rect x="481.6" width="14" rx="2" fill="url(#bar)" y="308" height="84"><animate attributeName="height" values="38;84;38" dur="2.8s" begin="-2.2s" repeatCount="indefinite"/><animate attributeName="y" values="354;308;354" dur="2.8s" begin="-2.2s" repeatCount="indefinite"/></rect>
+<rect x="500.0" width="14" rx="2" fill="url(#bar)" y="308" height="84"><animate attributeName="height" values="38;84;38" dur="3.0s" begin="-0.6s" repeatCount="indefinite"/><animate attributeName="y" values="354;308;354" dur="3.0s" begin="-0.6s" repeatCount="indefinite"/></rect>
+<rect x="518.4" width="14" rx="2" fill="url(#bar)" y="308" height="84"><animate attributeName="height" values="38;84;38" dur="2.2s" begin="-0.9s" repeatCount="indefinite"/><animate attributeName="y" values="354;308;354" dur="2.2s" begin="-0.9s" repeatCount="indefinite"/></rect>
+<rect x="536.8" width="14" rx="2" fill="url(#bar)" y="309" height="83"><animate attributeName="height" values="37;83;37" dur="3.1s" begin="-0.6s" repeatCount="indefinite"/><animate attributeName="y" values="355;309;355" dur="3.1s" begin="-0.6s" repeatCount="indefinite"/></rect>
+<rect x="555.2" width="14" rx="2" fill="url(#bar)" y="310" height="82"><animate attributeName="height" values="37;82;37" dur="2.6s" begin="-1.9s" repeatCount="indefinite"/><animate attributeName="y" values="355;310;355" dur="2.6s" begin="-1.9s" repeatCount="indefinite"/></rect>
+<rect x="573.6" width="14" rx="2" fill="url(#bar)" y="312" height="80"><animate attributeName="height" values="36;80;36" dur="3.4s" begin="-2.7s" repeatCount="indefinite"/><animate attributeName="y" values="356;312;356" dur="3.4s" begin="-2.7s" repeatCount="indefinite"/></rect>
+<rect x="592.0" width="14" rx="2" fill="url(#bar)" y="314" height="78"><animate attributeName="height" values="35;78;35" dur="2.6s" begin="-0.5s" repeatCount="indefinite"/><animate attributeName="y" values="357;314;357" dur="2.6s" begin="-0.5s" repeatCount="indefinite"/></rect>
+<rect x="610.4" width="14" rx="2" fill="url(#bar)" y="317" height="75"><animate attributeName="height" values="34;75;34" dur="2.8s" begin="-1.0s" repeatCount="indefinite"/><animate attributeName="y" values="358;317;358" dur="2.8s" begin="-1.0s" repeatCount="indefinite"/></rect>
+<rect x="628.8" width="14" rx="2" fill="url(#bar)" y="319" height="73"><animate attributeName="height" values="33;73;33" dur="3.1s" begin="-2.2s" repeatCount="indefinite"/><animate attributeName="y" values="359;319;359" dur="3.1s" begin="-2.2s" repeatCount="indefinite"/></rect>
+<rect x="647.2" width="14" rx="2" fill="url(#bar)" y="322" height="70"><animate attributeName="height" values="31;70;31" dur="2.4s" begin="-2.3s" repeatCount="indefinite"/><animate attributeName="y" values="361;322;361" dur="2.4s" begin="-2.3s" repeatCount="indefinite"/></rect>
+<rect x="665.6" width="14" rx="2" fill="url(#bar)" y="326" height="66"><animate attributeName="height" values="30;66;30" dur="1.9s" begin="-0.2s" repeatCount="indefinite"/><animate attributeName="y" values="362;326;362" dur="1.9s" begin="-0.2s" repeatCount="indefinite"/></rect>
+<rect x="684.0" width="14" rx="2" fill="url(#bar)" y="329" height="63"><animate attributeName="height" values="28;63;28" dur="2.6s" begin="-0.9s" repeatCount="indefinite"/><animate attributeName="y" values="364;329;364" dur="2.6s" begin="-0.9s" repeatCount="indefinite"/></rect>
+<rect x="702.4" width="14" rx="2" fill="url(#bar)" y="332" height="60"><animate attributeName="height" values="27;60;27" dur="2.6s" begin="-2.5s" repeatCount="indefinite"/><animate attributeName="y" values="365;332;365" dur="2.6s" begin="-2.5s" repeatCount="indefinite"/></rect>
+<rect x="720.8" width="14" rx="2" fill="url(#bar)" y="336" height="56"><animate attributeName="height" values="25;56;25" dur="2.8s" begin="-0.0s" repeatCount="indefinite"/><animate attributeName="y" values="367;336;367" dur="2.8s" begin="-0.0s" repeatCount="indefinite"/></rect>
+<rect x="739.2" width="14" rx="2" fill="url(#bar)" y="339" height="53"><animate attributeName="height" values="24;53;24" dur="3.3s" begin="-1.1s" repeatCount="indefinite"/><animate attributeName="y" values="368;339;368" dur="3.3s" begin="-1.1s" repeatCount="indefinite"/></rect>
+<rect x="757.6" width="14" rx="2" fill="url(#bar)" y="342" height="50"><animate attributeName="height" values="22;50;22" dur="2.8s" begin="-2.4s" repeatCount="indefinite"/><animate attributeName="y" values="370;342;370" dur="2.8s" begin="-2.4s" repeatCount="indefinite"/></rect>
+<rect x="776.0" width="14" rx="2" fill="url(#bar)" y="346" height="46"><animate attributeName="height" values="21;46;21" dur="2.0s" begin="-0.8s" repeatCount="indefinite"/><animate attributeName="y" values="371;346;371" dur="2.0s" begin="-0.8s" repeatCount="indefinite"/></rect>
+<rect x="794.4" width="14" rx="2" fill="url(#bar)" y="348" height="44"><animate attributeName="height" values="20;44;20" dur="2.9s" begin="-0.6s" repeatCount="indefinite"/><animate attributeName="y" values="372;348;372" dur="2.9s" begin="-0.6s" repeatCount="indefinite"/></rect>
+<rect x="812.8" width="14" rx="2" fill="url(#bar)" y="351" height="41"><animate attributeName="height" values="18;41;18" dur="3.2s" begin="-1.4s" repeatCount="indefinite"/><animate attributeName="y" values="374;351;374" dur="3.2s" begin="-1.4s" repeatCount="indefinite"/></rect>
+<rect x="831.2" width="14" rx="2" fill="url(#bar)" y="354" height="38"><animate attributeName="height" values="17;38;17" dur="2.8s" begin="-0.2s" repeatCount="indefinite"/><animate attributeName="y" values="375;354;375" dur="2.8s" begin="-0.2s" repeatCount="indefinite"/></rect>
+<rect x="849.6" width="14" rx="2" fill="url(#bar)" y="356" height="36"><animate attributeName="height" values="16;36;16" dur="3.3s" begin="-2.4s" repeatCount="indefinite"/><animate attributeName="y" values="376;356;376" dur="3.3s" begin="-2.4s" repeatCount="indefinite"/></rect>
+<rect x="868.0" width="14" rx="2" fill="url(#bar)" y="358" height="34"><animate attributeName="height" values="15;34;15" dur="2.5s" begin="-1.9s" repeatCount="indefinite"/><animate attributeName="y" values="377;358;377" dur="2.5s" begin="-1.9s" repeatCount="indefinite"/></rect>
+<rect x="886.4" width="14" rx="2" fill="url(#bar)" y="360" height="32"><animate attributeName="height" values="14;32;14" dur="1.9s" begin="-0.3s" repeatCount="indefinite"/><animate attributeName="y" values="378;360;378" dur="1.9s" begin="-0.3s" repeatCount="indefinite"/></rect>
+<rect x="904.8" width="14" rx="2" fill="url(#bar)" y="362" height="30"><animate attributeName="height" values="14;30;14" dur="3.4s" begin="-0.1s" repeatCount="indefinite"/><animate attributeName="y" values="378;362;378" dur="3.4s" begin="-0.1s" repeatCount="indefinite"/></rect>
+<rect x="923.2" width="14" rx="2" fill="url(#bar)" y="363" height="29"><animate attributeName="height" values="13;29;13" dur="2.7s" begin="-1.3s" repeatCount="indefinite"/><animate attributeName="y" values="379;363;379" dur="2.7s" begin="-1.3s" repeatCount="indefinite"/></rect>
+<rect x="941.6" width="14" rx="2" fill="url(#bar)" y="364" height="28"><animate attributeName="height" values="12;28;12" dur="2.8s" begin="-1.7s" repeatCount="indefinite"/><animate attributeName="y" values="380;364;380" dur="2.8s" begin="-1.7s" repeatCount="indefinite"/></rect>
+<path id="curve" d="M40 369 L49 367 L58 365 L68 363 L77 362 L86 360 L95 359 L104 358 L114 358 L123 358 L132 358 L141 358 L150 358 L160 359 L169 359 L178 359 L187 359 L196 358 L206 357 L215 356 L224 354 L233 351 L242 349 L252 346 L261 343 L270 340 L279 336 L288 333 L298 330 L307 327 L316 325 L325 323 L334 321 L344 319 L353 319 L362 318 L371 318 L380 318 L390 318 L399 318 L408 318 L417 318 L426 318 L436 317 L445 316 L454 315 L463 314 L472 313 L482 311 L491 310 L500 308 L509 307 L518 306 L528 305 L537 304 L546 304 L555 304 L564 305 L574 307 L583 308 L592 311 L601 313 L610 316 L620 319 L629 322 L638 325 L647 328 L656 330 L666 333 L675 335 L684 336 L693 337 L702 338 L712 339 L721 340 L730 340 L739 340 L748 341 L758 341 L767 342 L776 342 L785 344 L794 345 L804 347 L813 349 L822 351 L831 354 L840 357 L850 359 L859 362 L868 364 L877 367 L886 368 L896 370 L905 371 L914 372 L923 372 L932 372 L942 371 L951 371 L960 370" fill="none" stroke="#ffd166" stroke-width="2.5" stroke-linecap="round" filter="url(#glow)" pathLength="1" stroke-dasharray=".08 .02"><animate attributeName="stroke-dashoffset" from="0" to="-.1" dur="1s" repeatCount="indefinite"/></path>
+<circle r="6" fill="#fff" filter="url(#glow)"><animateMotion dur="6s" repeatCount="indefinite"><mpath xlink:href="#curve"/></animateMotion></circle>
+</svg>
